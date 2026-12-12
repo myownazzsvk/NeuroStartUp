@@ -7,3 +7,5 @@ NeuroStartUp — динамически развивающийся старта�
 Низкая цена
 
 ![NeuroStartUp] (./logo.png)
+
+FGFFGH
